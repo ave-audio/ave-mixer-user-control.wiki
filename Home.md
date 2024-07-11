@@ -13,6 +13,9 @@ Below is a list of blocksets available in this project. Click on any blockset to
 - Navigate through the blocksets using the links above.
 - Each section will provide detailed information about the respective blockset, including setup, operation, and troubleshooting tips.
 
+## Disclaimer
+The company does not take responsibility for any inaccuracies or incomplete information in this manual. Users are encouraged to use this manual as a guide and to seek additional information when necessary. The content will be updated regularly to ensure the most accurate and comprehensive information is available.
+
 ## Upcoming Sections
 - More blocksets and features will be documented soon.
 - We appreciate your patience as we continue to expand and improve this manual.
