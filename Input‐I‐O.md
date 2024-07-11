@@ -6,7 +6,7 @@ The Input I/O blockset allows you to manage your audio input channels with vario
 ### Controls
 - **Insert I/O:** Toggles the Insert I/O on and off.
 - **Phantom Power:** Toggles the phantom power (+48V) on and off.
-- **Analog Gain:** Adjusts the analog gain from 0 dB to 70 dB, introduced by the analog front-end before A/D conversion.
+- **Analog Gain:** Adjusts the analog gain from 0 dB to 70 dB, introduced by the analog front-end before A/D conversion. The gain is adjusted by typing the value in steps of 0.5 dB.
 
 ### How to Use
 #### Enabling Insert I/O
@@ -21,13 +21,14 @@ The Input I/O blockset allows you to manage your audio input channels with vario
 
 #### Adjusting Analog Gain
 1. Locate the Analog Gain control in the desired input channel.
-2. Adjust the gain by clicking the up or down buttons or by typing in the value.
+2. Type the desired gain value in the input box. The gain adjusts in steps of 0.5 dB.
 3. The gain value is displayed in decibels (dB), ranging from 0 dB to 70 dB.
 
 ### Tips for Optimal Use
 - **Ensure Phantom Power Compatibility:** Before enabling phantom power, verify that the connected device requires phantom power to avoid potential damage.
 - **Gain Staging:** Properly adjust the analog gain to ensure optimal signal levels without clipping or excessive noise.
-- **Monitor Insert I/O:** When enabling Insert I/O, ensure the external processor is properly connected and configured.
+- **Typical Gain Values:** Usual gain values are around 25 dB - 30 dB, depending on the microphone sensitivity.
+- **Minimize Noise:** Excessive analog gain can increase the background noise across the microphone cables, especially if they are long. Adjust the gain to an optimal level to minimize noise.
 
 ### Troubleshooting
 - **No Sound:** Check if the Insert I/O and Phantom Power settings are correctly configured. Verify the analog gain is set appropriately.
