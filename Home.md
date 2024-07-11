@@ -1,4 +1,4 @@
-# Welcome to the Project Wiki
+# Welcome to the AVE Mixer User Control Software Wiki
 
 ## Introduction
 This manual is currently under construction. Sections will be gradually uploaded. Stay tuned for updates!
