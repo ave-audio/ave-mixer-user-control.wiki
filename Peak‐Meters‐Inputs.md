@@ -1,16 +1,16 @@
 # Peak Meters (Inputs) Blockset
 
 ## Overview
-The Peak Meters (Inputs) blockset provides real-time peak level monitoring for each input channel. This blockset measures the peak levels, not the RMS levels, ensuring accurate peak detection to prevent clipping and maintain audio quality.
+The Peak Meters (Inputs) blockset provides real-time peak level monitoring for each input channel. This blockset measures the peak levels, not the RMS levels, ensuring accurate peak detection to prevent clipping and maintain audio quality. The internal full scale is set up to +10 dBFS, allowing for headroom above 0 dBFS.
 
 ### Controls and Indicators
 - **Clipping Indicator:** Shows whether the input signal is clipping.
-- **Peak Level Meter:** Displays the peak level in dBFS (decibels relative to full scale).
+- **Peak Level Meter:** Displays the peak level in dBFS (decibels relative to full scale), ranging from -100 dBFS to +10 dBFS.
 
 ### How to Use
 #### Monitoring Peak Levels
 1. Each input channel is equipped with a peak level meter.
-2. The peak level meter displays real-time peak levels ranging from -100 dBFS to 0 dBFS.
+2. The peak level meter displays real-time peak levels ranging from -100 dBFS to +10 dBFS.
 3. The red zone at the top of the meter indicates levels approaching clipping.
 
 #### Clipping Indicator
