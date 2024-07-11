@@ -7,6 +7,7 @@ This manual is currently under construction. Sections will be gradually uploaded
 Below is a list of blocksets available in the AVE Mixer User Control software. These blocksets refer to various stages of signal processing in the layout from input to output of the mixer. Click on any blockset to view detailed documentation and usage instructions.
 
 ### Blocksets
+- [Peak Meters (Inputs)](Peak-Meters-Inputs)
 - [Input I/O](Input-I-O)
 
 ### How to Use the Wiki
