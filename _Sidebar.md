@@ -2,6 +2,6 @@
 
 - [Home](Home)
 - [Blocksets](#)
-  - [Peak Meters (Inputs)](Peak-Meters-Inputs)
-  - [Input I/O](Input-I-O)
-  - [Equalizers (Inputs)](Equalizers-Inputs)
+  - [Peak Meters (Inputs)](Peak%E2%80%90Meters%E2%80%90Inputs)
+  - [Input I/O](Input%E2%80%90I%E2%80%90O)
+  - [Equalizers (Inputs)](Equalizers%E2%80%90Inputs)
