@@ -1,4 +1,4 @@
-## Low-Pass/High-Pass Filter Sub-Window
+## Low-Pass/High-Pass Filter
 
 The Low-Pass/High-Pass Filter sub-window allows for detailed configuration of the filters applied to each input channel. This sub-window provides several options to fine-tune the filters to achieve the desired audio processing.
 
