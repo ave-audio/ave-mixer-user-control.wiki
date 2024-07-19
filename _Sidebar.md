@@ -2,7 +2,7 @@
 
 - [Home](Home)
 - [Inputs Blocksets](#)
-  - [Peak Meters](Peak%E2%80%90Meters%E2%80%90(Inputs))
+  - [Peak Meters](Peak‐Meters-(Inputs))
   - [Input I/O](Input%E2%80%90I%E2%80%90O%E2%80%90(Inputs))
   - [Equalizers](Peak‐Meters-(Inputs))
     - [Low‐Pass High‐Pass Filter](Low%E2%80%90Pass-High%E2%80%90Pass-Filter%E2%80%90(Inputs))
