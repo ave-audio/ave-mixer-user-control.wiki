@@ -1,4 +1,4 @@
-# Peak Meters (Inputs) Blockset
+# Peak Meters (Inputs)
 
 ## Overview
 The Peak Meters (Inputs) blockset provides real-time peak level monitoring for each input channel. This blockset measures the peak levels, not the RMS levels, ensuring accurate peak detection to prevent clipping and maintain audio quality. The internal full scale is set up to +10 dBFS, allowing for headroom above 0 dBFS.
