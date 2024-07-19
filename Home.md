@@ -7,10 +7,12 @@ This manual is currently under construction. Sections will be gradually uploaded
 Below is a list of blocksets available in the AVE Mixer User Control software. These blocksets refer to various stages of signal processing in the layout from input to output of the mixer. Click on any blockset to view detailed documentation and usage instructions.
 
 ### Blocksets
-- [Peak Meters (Inputs)](Peak%E2%80%90Meters%E2%80%90Inputs)
-- [Input I/O](Input%E2%80%90I%E2%80%90O)
-- [Equalizers (Inputs)](Equalizers%E2%80%90Inputs)
-  - [Low‐Pass High‐Pass Filter (Inputs)](Low%E2%80%90Pass-High%E2%80%90Pass-Filter-Inputs)
+- [Inputs Blocksets](#)
+  - [Peak Meters](Peak‐Meters-(Inputs))
+  - [Input I/O](Input‐I‐O-(Inputs))
+  - [Equalizers](Parametric-Equalizer-(Inputs))
+    - [Low‐Pass High‐Pass Filter](Low‐Pass-High‐Pass-Filter-(Inputs))
+    - [Parametric Equalizer](Parametric-Equalizer-(Inputs))
 
 ### How to Use the Wiki
 - Navigate through the blocksets using the links above.
