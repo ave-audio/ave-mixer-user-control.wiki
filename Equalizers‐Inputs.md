@@ -1,4 +1,4 @@
-# Equalizers (Inputs)
+# Equalizers
 
 The Equalizers (Inputs) blockset provides several audio processing options for each input channel, including anti-hum filters, low-pass/high-pass filters, and parametric equalization. This blockset allows fine-tuning of the audio signal before it proceeds to other stages in the mixer.
 
