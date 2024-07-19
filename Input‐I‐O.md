@@ -1,4 +1,4 @@
-# Input I/O Blockset
+# Input I/O (Inputs)
 
 ## Overview
 The Input I/O blockset allows you to manage your audio input channels with various controls including Insert I/O, Phantom Power, and Analog Gain.
