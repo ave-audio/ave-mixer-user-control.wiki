@@ -7,3 +7,4 @@
   - [Equalizers](Parametric-Equalizer-(Inputs))
     - [Low‐Pass High‐Pass Filter](Low‐Pass-High‐Pass-Filter-(Inputs))
     - [Parametric Equalizer](Parametric-Equalizer-(Inputs))
+  - [Noise Gates](Noise-Gates-(Inputs))
