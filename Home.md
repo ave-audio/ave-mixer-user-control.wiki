@@ -16,6 +16,7 @@ Below is a list of blocksets available in the AVE Mixer User Control software. T
   - [Noise Gates](Noise-Gates-(Inputs))
   - [Compressors](Compressors-(Inputs))
   - [Multiband Compressors](Multiband-Compressors-(Inputs))
+  - [Faders](Faders-(inputs))
 
 ### How to Use the Wiki
 - Navigate through the blocksets using the links above.
