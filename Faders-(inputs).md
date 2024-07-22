@@ -1,6 +1,6 @@
 # Faders
 
-The Faders Blockset is designed exclusively for the Andante series digital mixers and provides precise control over the input levels of multiple channels. This setup enables users to adjust the volume of each input channel individually, ensuring the perfect balance and mix of audio signals.
+The Faders Blockset provides precise control over the input levels of multiple channels. This setup enables users to adjust the volume of each input channel individually, ensuring the perfect balance and mix of audio signals.
 
 ## Components of the Faders (Inputs) Panel
 
