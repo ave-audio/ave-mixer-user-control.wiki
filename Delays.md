@@ -1,4 +1,4 @@
-# Delays (Outputs) Blockset
+# Delays Blockset
 
 The Delays (Outputs) Blockset provides control over the delay and phase settings for multiple output channels. This blockset is essential for aligning audio signals in various applications, such as live sound reinforcement, where precise timing and phase alignment are crucial to avoid issues like echo and phase cancellation.
 
