@@ -14,6 +14,7 @@ Below is a list of blocksets available in the AVE Mixer User Control software. T
     - [Low‐Pass High‐Pass Filter](Low‐Pass-High‐Pass-Filter-(Inputs))
     - [Parametric Equalizer](Parametric-Equalizer-(Inputs))
   - [Noise Gates](Noise-Gates-(Inputs))
+  - [Compressors](Compressors-(Inputs))
 
 ### How to Use the Wiki
 - Navigate through the blocksets using the links above.
