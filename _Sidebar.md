@@ -14,4 +14,4 @@
   - [Automix](Automixer-(Inputs))
 - [Matrix Mixer Blockset](Matrix-Mixer)
 - [Outputs Blocksets](#)
-  - [Levels Control](Levels-(Outputs))
+  - [Levels Outs](Levels-Outs-(Outputs))
