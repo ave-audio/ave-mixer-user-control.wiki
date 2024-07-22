@@ -15,3 +15,4 @@
 - [Matrix Mixer Blockset](Matrix-Mixer)
 - [Outputs Blocksets](#)
   - [Levels Outs](Levels-Outs-(Outputs))
+  - [Delays](Delays-(Outputs))
