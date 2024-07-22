@@ -59,4 +59,24 @@ Each band (Low, Mid, High) has its own set of controls:
 
 ## Features
 - **Multiband Control**: The compressor allows for independent compression settings for low, mid, and high-frequency bands, providing more precise and transparent dynamic control.
-- **Flexible Configuration**: Adjustable threshold, ratio, post gain, attack time, and release time parameters for each band allow for fine-tuning of the compressor
+- **Flexible Configuration**: Adjustable threshold, ratio, post gain, attack time, and release time parameters for each band allow for fine-tuning of the compressor's response.
+- **Visual Feedback**: Activity indicators and gain reduction meters for each band provide real-time feedback on the compressor's operation, making it easier to understand and adjust settings.
+
+## Notes on Using the Multiband Compressor
+
+### De-Essing
+De-essing is a technique used to reduce sibilance, which is the excessive "s" and "sh" sounds in vocal recordings. These sounds are typically found in the higher frequency ranges. By using the multiband compressor to target only the high-frequency band, you can effectively reduce sibilance without affecting the overall sound quality of the vocal.
+
+**Steps for De-Essing:**
+1. **Set the High Frequency Band**: Identify the frequency range where sibilance occurs (typically between 4 kHz and 10 kHz) and set the high-frequency cutoff accordingly.
+2. **Adjust Threshold and Ratio**: Lower the threshold and increase the ratio for the high band to compress the sibilant frequencies when they become too prominent.
+3. **Fine-Tune Attack and Release**: Set a fast attack time to catch the sharp sibilant sounds quickly and a moderate release time to avoid abrupt changes in gain reduction.
+
+### Dynamic Filtering
+Dynamic filtering involves using compression to control the frequency content of an audio signal dynamically. This technique can be used to make certain frequency ranges more or less prominent depending on the dynamics of the signal.
+
+**Steps for Dynamic Filtering:**
+1. **Set Frequency Bands**: Divide the signal into appropriate frequency bands that you want to control dynamically.
+2. **Adjust Compression Settings**: For each band, set the threshold, ratio, attack, and release times based on the desired dynamic behavior. For example, you might want the low-frequency band to be more compressed during loud passages to prevent it from overpowering the mix.
+3. **Use Post Gain**: Adjust the post gain for each band to ensure a balanced output after compression. This allows you to emphasize or de-emphasize specific frequency ranges dynamically.
+
