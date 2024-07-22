@@ -61,9 +61,9 @@ The auto-mixer dynamically computes the threshold for each input channel in an a
 The NOM gain adjustment is a critical feature that helps maintain consistent audio levels when multiple microphones are active. As the number of open microphones increases, the overall system gain must be reduced to prevent feedback and manage the sound level effectively. This reduction is calculated as follows:
 
 1. **NOM Attenuation**: For every doubling of the number of open microphones, the system gain is reduced by 3 dB. This is represented by the formula:
-   \[
-   \text{NOM Attenuation (dB)} = 10 \log_{10}(\text{NOM})
-   \]
+   
+   $\text{NOM Attenuation (dB)} = 10 \log_{10}(\text{NOM})$
+
    where NOM is the number of open microphones.
 2. **Automatic Gain Reduction**: The auto-mixer automatically inserts the necessary attenuation to ensure that the total system gain remains constant, regardless of the number of active microphones.
 
