@@ -1,6 +1,6 @@
-# Faders (Inputs) Blockset (Andante Series Only)
+# Faders
 
-The Faders (Inputs) Blockset is designed exclusively for the Andante series digital mixers and provides precise control over the input levels of multiple channels. This setup enables users to adjust the volume of each input channel individually, ensuring the perfect balance and mix of audio signals.
+The Faders Blockset is designed exclusively for the Andante series digital mixers and provides precise control over the input levels of multiple channels. This setup enables users to adjust the volume of each input channel individually, ensuring the perfect balance and mix of audio signals.
 
 ## Components of the Faders (Inputs) Panel
 
@@ -13,7 +13,7 @@ The Faders (Inputs) Blockset is designed exclusively for the Andante series digi
 - **Description**: Allows direct input of the desired volume level.
 - **Usage**: Type the desired volume level in dB into the textbox below the fader, with adjustments possible in 0.5 dB steps.
 
-### Maximal Increment/Decrement [±, dB]
+### Maximal Increment/Decrement [±, dB] (Andante Series Only)
 - **Description**: Specifies the maximum allowable adjustment range that can be applied using the front panel knob, also in 0.5 dB steps.
 - **Usage**: Define the maximum increase or decrease in volume to prevent adjustments beyond the nominal level set during the mixer installation. This feature helps to avoid issues such as acoustic feedback.
 
