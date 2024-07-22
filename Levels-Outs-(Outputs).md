@@ -1,8 +1,8 @@
-# Levels (Outputs) Blockset
+# Levels Outs
 
-The Levels (Outputs) Blockset provides control and monitoring of output levels for multiple channels. This blockset is essential for precise level adjustments in various audio applications, including live sound, broadcast, and studio environments. Each output channel can be individually adjusted, ensuring optimal audio levels and consistency across all outputs.
+The Levels Outs Blockset provides control and monitoring of output levels for multiple channels. This blockset is essential for precise level adjustments in various audio applications, including live sound, broadcast, and studio environments. Each output channel can be individually adjusted, ensuring optimal audio levels and consistency across all outputs.
 
-## Components of the Levels (Outputs) Panel
+## Components of the Levels Outs Panel
 
 Each output channel has dedicated controls and indicators for easy and precise adjustments:
 
