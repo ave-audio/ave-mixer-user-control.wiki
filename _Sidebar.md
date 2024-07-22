@@ -12,3 +12,4 @@
   - [Multiband Compressors](Multiband-Compressors-(Inputs))
   - [Faders](Faders-(inputs))
   - [Automix](Automixer-(Inputs))
+- [Matrix Mixer Blockset](Matrix-Mixer)
