@@ -10,3 +10,4 @@
   - [Noise Gates](Noise-Gates-(Inputs))
   - [Compressors](Compressors-(Inputs))
   - [Multiband Compressors](Multiband-Compressors-(Inputs))
+  - [Faders](Faders-(inputs))
