@@ -21,6 +21,7 @@ Below is a list of blocksets available in the AVE Mixer User Control software. T
 - [Matrix Mixer Blockset](Matrix-Mixer)
 - [Outputs Blocksets](#)
   - [Levels Outs](Levels-Outs-(Outputs))
+  - [Delays](Delays-(Outputs))
 
 ### How to Use the Wiki
 - Navigate through the blocksets using the links above.
