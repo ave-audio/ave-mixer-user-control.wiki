@@ -10,11 +10,11 @@ A limiter functions by sharply reducing the gain of an audio signal that exceeds
 
 Each output channel has dedicated controls and indicators for easy and precise adjustments:
 
-#### Output Channels
-- **Description**: Each column represents an output channel, such as `Output1`, `Output2`, etc. Users can change the name of the output channel to better reflect its purpose or location.
-- **Usage**: Corresponds to the physical output channels on the mixer. Click on the output channel name to edit and rename it.
+### Output Channel
+- **Description**: It represents the output channel.
+- **Usage**: Corresponds to the physical output channel on the mixer. Click on the output channel name to edit and rename it.
 
-#### Limiter
+### Limiter
 - **Description**: A button to enable or disable the limiter function on the respective output channel.
 - **Usage**: Click the button to toggle the limiter function on or off. The button will light up when the function is enabled.
 
