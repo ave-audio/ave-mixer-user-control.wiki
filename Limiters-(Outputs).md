@@ -1,12 +1,12 @@
-## Limiter
+## Limiters
 
-The Limiter (Outputs) Blockset provides control over the limiter settings for multiple output channels. A limiter is a type of compressor designed to prevent audio signals from exceeding a specified level, ensuring that the output remains within a safe range to avoid distortion and protect audio equipment.
+The Limiters (Outputs) Blockset provides control over the limiter settings for multiple output channels. A limiter is a type of compressor designed to prevent audio signals from exceeding a specified level, ensuring that the output remains within a safe range to avoid distortion and protect audio equipment.
 
 ### Overview
 
 A limiter functions by sharply reducing the gain of an audio signal that exceeds a certain threshold, effectively "limiting" the maximum output level. This is particularly useful in live sound and broadcast environments where unexpected peaks can cause distortion or damage equipment.
 
-### Components of the Limiter Panel
+### Components of the Limiters Panel
 
 Each output channel has dedicated controls and indicators for easy and precise adjustments:
 
