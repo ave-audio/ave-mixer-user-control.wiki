@@ -12,6 +12,12 @@ For a deeper understanding of the advanced features of auto-mixers, refer to the
 - [Number of Open Microphones (NOM) Gain](#number-of-open-microphones-nom-gain)
 - [Comb Filtering Effect](#comb-filtering-effect).
 
+### Note:
+
+**For auto-mixer proper working, best microphone level range is between -40 dBFS and -10 dBFS on Input Peak Level Meter.**
+
+**Make sure you get the right gain on the analog input gain control.**
+
 ## Components of the Auto-Mixers (Inputs) Panel
 
 Each input channel has its own dedicated controls and indicators, designed for intuitive and precise adjustments:
