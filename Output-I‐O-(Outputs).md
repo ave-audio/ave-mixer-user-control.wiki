@@ -8,7 +8,7 @@ Each output channel has dedicated controls and indicators for easy and precise a
 
 #### Output Channels
 - **Description**: Each column represents an output channel, such as `Output1`, `Output2`, etc. Users can change the name of the output channel to better reflect its purpose or location.
-- **Usage**: Corresponds to the physical or logical output channels on the mixer. Click on the output channel name to edit and rename it.
+- **Usage**: Corresponds to the physical output channels on the mixer. Click on the output channel name to edit and rename it.
 
 #### Insert I/O
 - **Description**: A button to enable or disable the insert I/O function on the respective output channel.
