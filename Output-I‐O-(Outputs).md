@@ -20,13 +20,12 @@ Each output channel has dedicated controls and indicators for easy and precise m
 
 ### Tips for Optimal Use
 
-- **Avoid Clipping**: Always monitor the peak levels to ensure they do not enter the clipping zone. Adjust the input gain accordingly.
-- **Calibration**: Regularly calibrate your input levels to maintain optimal signal quality and avoid distortion.
+- **Avoid Clipping**: Always monitor the peak levels to ensure they do not enter the clipping zone. Adjust the output level accordingly.
 - **Peak vs. RMS**: Remember that this blockset measures peak levels, which can help identify short, intense bursts of signal that RMS meters might miss.
 
 ### Troubleshooting
 
-- **Persistent Clipping**: If the clipping indicator is frequently lighting up, reduce the input gain or check the source signal for excessive levels.
+- **Persistent Clipping**: If the clipping indicator is frequently lighting up, reduce the output level or check the source signal for excessive levels.
 
 ### Additional Information
 
