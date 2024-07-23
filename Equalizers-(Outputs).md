@@ -1,4 +1,4 @@
-# Equalizers (Outputs) Blockset
+# Equalizers
 
 The Equalizers (Outputs) Blockset provides comprehensive equalization controls for multiple output channels. This blockset allows you to fine-tune the audio output using parametric EQ, graphic EQ, and low-pass/high-pass filters. This is particularly useful in various audio applications, including live sound, broadcast, and studio environments, where precise equalization is crucial for optimal sound quality.
 
@@ -8,7 +8,7 @@ Each output channel has dedicated controls and indicators for easy and precise a
 
 ### Output Channels
 - **Description**: Each column represents an output channel, such as `Output1`, `Output2`, etc.
-- **Usage**: Corresponds to the physical or logical output channels on the mixer.
+- **Usage**: Corresponds to the physical output channels on the mixer.
 
 ### Parametric EQ
 - **Description**: Button to open the parametric equalizer settings.
