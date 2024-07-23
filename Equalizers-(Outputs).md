@@ -16,7 +16,7 @@ Each output channel has dedicated controls and indicators for easy and precise a
 
 ### Graphic EQ
 - **Description**: Button to open the graphic equalizer settings.
-- **Usage**: Click the "Open" button to access and adjust the graphic EQ settings for the respective output channel.
+- **Usage**: Click the "Open" button to access and adjust the graphic EQ settings for the respective output channel.- **Description**: Button to open the graphic equalizer settings. The Graphic EQ comprises 31 bands, each one 1/3 octave wide.
 
 ### Low-Pass/High-Pass Filter
 - **Description**: Button to open the low-pass/high-pass filter settings.
