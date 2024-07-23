@@ -1,4 +1,4 @@
-# Multiband Compressors (Inputs)
+# Multiband Compressors
 
 The Multiband Compressor Blockset is designed to control the dynamic range of audio signals across different frequency bands. By dividing the audio signal into multiple frequency bands and applying compression independently to each band, it allows for more precise and transparent control of the audio dynamics. Below is an overview of the various components and functionalities of the Multiband Compressor Blockset.
 
