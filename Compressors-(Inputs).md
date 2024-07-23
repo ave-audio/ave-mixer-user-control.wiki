@@ -1,4 +1,4 @@
-# Compressors (Inputs)
+# Compressors
 
 The Compressor Blockset is designed to control the dynamic range of audio signals by reducing the level of loud sounds and amplifying quieter sounds, thereby achieving a more consistent and polished audio output. Below is an overview of the various components and functionalities of the Compressor Blockset.
 
