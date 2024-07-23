@@ -25,6 +25,8 @@ Below is a list of blocksets available in the AVE Mixer User Control software. T
   - [Equalizers](Equalizers-(Outputs))
     - [Parametric Equalizer](Parametric-Equalizer-(Outputs))
     - [Graphic Equalizer](Graphic-Equalizer-(Outputs))
+    - [Low‐Pass High‐Pass Filter](Low‐Pass-High‐Pass-Filter-(Outputs))
+  - [Anti-feedbacks](Anti‐feedbacks-(Outputs))
 
 ### How to Use the Wiki
 - Navigate through the blocksets using the links above.
