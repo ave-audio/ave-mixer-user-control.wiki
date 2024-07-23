@@ -1,4 +1,4 @@
-# Anti-feedbacks (Outputs) Blockset
+# Anti-feedbacks
 
 The Anti-feedbacks (Outputs) Blockset provides control over the feedback suppression settings for multiple output channels. This blockset is essential in live sound and broadcast environments where feedback can be a significant issue, ensuring clean and clear audio output by automatically detecting and reducing feedback.
 
