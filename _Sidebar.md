@@ -19,3 +19,4 @@
   - [Equalizers](Equalizers-(Outputs))
     - [Parametric Equalizer](Parametric-Equalizer-(Outputs))
     - [Graphic Equalizer](Graphic-Equalizer-(Outputs))
+  - [Anti-feedbacks](Anti‐feedbacks-(Outputs))
