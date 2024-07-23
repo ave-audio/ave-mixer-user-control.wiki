@@ -17,3 +17,4 @@
   - [Levels Outs](Levels-Outs-(Outputs))
   - [Delays](Delays-(Outputs))
   - [Equalizers](Equalizers-(Outputs))
+    - [Parametric Equalizer](Parametric-Equalizer-(Outputs))
