@@ -24,6 +24,7 @@ Below is a list of blocksets available in the AVE Mixer User Control software. T
   - [Delays](Delays-(Outputs))
   - [Equalizers](Equalizers-(Outputs))
     - [Parametric Equalizer](Parametric-Equalizer-(Outputs))
+    - [Graphic Equalizer](Graphic-Equalizer-(Outputs))
 
 ### How to Use the Wiki
 - Navigate through the blocksets using the links above.
