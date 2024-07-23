@@ -1,4 +1,4 @@
-# Matrix Mixer Blockset
+# Matrix Mixer
 
 The Matrix Mixer Blockset provides a flexible routing and level control interface for multiple input and output channels. This blockset allows you to route any input to any output, providing independent level control for each routing path. This is particularly useful in complex audio setups where you need precise control over signal distribution, such as in large venues, broadcast environments, and multi-zone audio systems.
 
