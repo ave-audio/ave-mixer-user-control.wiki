@@ -1,30 +1,33 @@
-# Peak Meters
+## Peak Meters
 
-## Overview
-The Peak Meters (Inputs) blockset provides real-time peak level monitoring for each input channel. This blockset measures the peak levels, not the RMS levels, ensuring accurate peak detection to prevent clipping and maintain audio quality. The internal full scale is set up to +10 dBFS, allowing for headroom above 0 dBFS.
+The Peak Meters (Inputs) Blockset provides real-time monitoring of the peak levels for multiple input channels. This blockset is essential for ensuring that audio signals remain within the desired range, preventing distortion and maintaining optimal audio quality.
 
-### Controls and Indicators
-- **Clipping Indicator:** Shows whether the input signal is clipping.
-- **Peak Level Meter:** Displays the peak level in dBFS (decibels relative to full scale), ranging from -100 dBFS to +10 dBFS.
+### Components of the Peak Meters Panel
 
-### How to Use
-#### Monitoring Peak Levels
-1. Each input channel is equipped with a peak level meter.
-2. The peak level meter displays real-time peak levels ranging from -100 dBFS to +10 dBFS.
-3. The red zone at the top of the meter indicates levels approaching clipping.
+Each input channel has dedicated controls and indicators for easy and precise monitoring:
+
+#### Input Channels
+- **Description**: Each column represents an input channel, such as `Input1`, `Input2`, etc. Users can change the name of the input  channel to better reflect its purpose or location.
+- **Usage**: Corresponds to the physical input channels on the mixer. Click on the input channel name to edit and rename it.
 
 #### Clipping Indicator
-1. The clipping indicator is located above the peak level meter for each input.
-2. When the input signal clips, the indicator will light up to alert the user.
-3. To reset the clipping indicator, reduce the input level and ensure it does not exceed 0 dBFS.
+- **Description**: An LED indicator that lights up when the input  signal level exceeds the maximum allowable threshold, indicating clipping.
+- **Usage**: Monitor the clipping indicator to ensure that the input signal is not distorting. Adjust the input level if the indicator lights up.
+
+#### Peak Level Meter
+- **Description**: A vertical bar meter that displays the peak level of the input signal in decibels relative to full scale (dBFS). The meter displays real-time peak levels ranging from -100 dBFS to +10 dBFS.
+- **Usage**: Observe the peak level meter to monitor the input signal level. Ensure that the peak levels stay within the desired range to maintain audio quality.
 
 ### Tips for Optimal Use
-- **Avoid Clipping:** Always monitor the peak levels to ensure they do not enter the clipping zone. Adjust the input gain accordingly.
-- **Calibration:** Regularly calibrate your input levels to maintain optimal signal quality and avoid distortion.
-- **Peak vs. RMS:** Remember that this blockset measures peak levels, which can help identify short, intense bursts of signal that RMS meters might miss.
+
+- **Avoid Clipping**: Always monitor the peak levels to ensure they do not enter the clipping zone. Adjust the input analog gain accordingly.
+- **Peak vs. RMS**: Remember that this blockset measures peak levels, which can help identify short, intense bursts of signal that RMS meters might miss.
 
 ### Troubleshooting
-- **Persistent Clipping:** If the clipping indicator is frequently lighting up, reduce the input gain or check the source signal for excessive levels.
-- **Inaccurate Readings:** Ensure the peak meters are calibrated correctly. If the meters are not showing accurate levels, consider recalibrating the entire input chain.
 
-By following these instructions, you can effectively use the Peak Meters (Inputs) blockset to monitor and manage your input signal levels.
+- **Persistent Clipping**: If the clipping indicator is frequently lighting up, reduce the input analog gain level or check the source signal for excessive levels.
+
+### Additional Information
+
+- Learn more about [decibels relative to full scale (dBFS)](https://en.wikipedia.org/wiki/DBFS).
+- Understand the importance of [audio peak meters](https://en.wikipedia.org/wiki/Peak_programme_meter).
