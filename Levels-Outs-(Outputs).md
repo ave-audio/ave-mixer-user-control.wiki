@@ -6,9 +6,9 @@ The Levels Outs Blockset provides control and monitoring of output levels for mu
 
 Each output channel has dedicated controls and indicators for easy and precise adjustments:
 
-### Output Channels
-- **Description**: Each column represents an output channel, such as `Output1`, `Output2`, etc.
-- **Usage**: Corresponds to the physical or logical output channels on the mixer. Click on the output channel name to edit and rename it.
+### Output Channel
+- **Description**: It represents the output channel.
+- **Usage**: Corresponds to the physical output channel on the mixer. Click on the output channel name to edit and rename it.
 
 ### Level Control
 - **Description**: A vertical slider for adjusting the output level.
