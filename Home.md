@@ -31,6 +31,7 @@ Below is a list of blocksets available in the AVE Mixer User Control software. T
   - [Compressors](Compressors-(Outputs))
   - [Limiters](Limiters-(Outputs))
   - [Output I/O](Output-I‐O-(Outputs))
+  - [Peak Meters](Peak‐Meters-(Outputs))
 
 ### How to Use the Wiki
 - Navigate through the blocksets using the links above.
