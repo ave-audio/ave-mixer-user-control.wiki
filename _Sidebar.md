@@ -22,3 +22,4 @@
     - [Low‐Pass High‐Pass Filter](Low‐Pass-High‐Pass-Filter-(Outputs))
   - [Anti-feedbacks](Anti‐feedbacks-(Outputs))
   - [Noise Gates](Noise-Gates-(Outputs))
+  - [Compressors](Compressors-(Outputs))
