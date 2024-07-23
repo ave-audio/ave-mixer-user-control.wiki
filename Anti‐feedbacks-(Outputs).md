@@ -1,4 +1,4 @@
-## Anti-feedbacks (Outputs) Blockset
+## Anti-feedbacks
 
 The Anti-feedbacks (Outputs) Blockset provides control over the feedback suppression settings for multiple output channels. This blockset is essential in live sound and broadcast environments where feedback can be a significant issue, ensuring clean and clear audio output by automatically detecting and reducing feedback.
 
@@ -75,10 +75,18 @@ The Anti-feedback Settings Sub-Window provides detailed configuration options fo
 - **Usage**: Enter the desired bandwidth in octaves only in manual mode. In auto mode, the bandwidth is automatically adjusted.
 
 ### Graphical Display
-- **Description**: The graphical display shows the magnitude response of the selected filter settings. Users can monitor the notch filter assignments on the magnitude display during real-time operations and how much the notch filters attenuate different frequencies.
+- **Description**: The graphical display shows the magnitude response of the selected filter settings. Users can monitor the notch filter assignments on the magnitude display during real-time operations and see how much the notch filters attenuate different frequencies.
 
 ### Practical Applications
 
 - **Live Sound**: Automatically detect and suppress feedback in live sound environments, ensuring clear audio output.
 - **Broadcast and Recording**: Reduce feedback during recording or live broadcast to maintain sound quality.
 - **Public Address Systems**: Prevent feedback in PA systems used in venues like auditoriums, conference rooms, and churches.
+
+### Additional Information
+
+- More information on [audio feedback](https://en.wikipedia.org/wiki/Audio_feedback).
+- Learn about [notch filters](https://en.wikipedia.org/wiki/Band-stop_filter).
+- Details on [acoustic feedback](https://en.wikipedia.org/wiki/Acoustic_feedback).
+
+This setup allows for comprehensive and user-friendly management of feedback suppression across multiple output channels, making it an essential component for various audio mixing scenarios.
