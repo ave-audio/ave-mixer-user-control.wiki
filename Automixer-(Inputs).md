@@ -22,6 +22,10 @@ For a deeper understanding of the advanced features of auto-mixers, refer to the
 
 Each input channel has its own dedicated controls and indicators, designed for intuitive and precise adjustments:
 
+### Input Channels
+- **Description**: Each column represents an input channel, such as `Input1`, `Input2`, etc.
+- **Usage**: Corresponds to the physical output channels on the mixer. Click on the input channel name to edit and rename it.
+
 ### Selecting Indicator
 - **Description**: Indicates whether the channel is currently selected by the auto-mixer.
 - **Usage**: Monitor this indicator to see which channels are active.
