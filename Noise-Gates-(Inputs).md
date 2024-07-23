@@ -4,6 +4,10 @@ The Noise Gates blockset provides users with tools to manage audio signal dynami
 
 ## Components of the Noise Gates Panel
 
+### Input Channels
+- **Description**: Each column represents an input channel, such as `Input1`, `Input2`, etc.
+- **Usage**: Corresponds to the physical output channels on the mixer. Click on the input channel name to edit and rename it.
+
 ### Insert I/O
 - **Description**: Used to enable or disable the noise gate on the relative input channel.
 - **Usage**: Select the input channel to apply the noise gate, and toggle it on or off.
