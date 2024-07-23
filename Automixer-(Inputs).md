@@ -1,4 +1,4 @@
-# Auto-Mixers (Inputs) Blockset
+# Auto-Mixers
 
 The Auto-Mixers (Inputs) Blockset provides automatic mixing capabilities across all series of digital mixers. This blockset dynamically manages the gain and threshold levels of multiple input channels, ensuring that active microphones are amplified while minimizing background noise and preventing acoustic feedback. It is particularly useful in environments with multiple microphones, such as conferences, panel discussions, churches, and broadcast settings.
 
