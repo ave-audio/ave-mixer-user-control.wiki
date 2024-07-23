@@ -4,6 +4,10 @@ The Multiband Compressor Blockset is designed to control the dynamic range of au
 
 ## Components of the Multiband Compressor Panel
 
+### Input Channel
+- **Description**: It represents the input channel.
+- **Usage**: Corresponds to the physical input channel on the mixer. Click on the input channel name to edit and rename it.
+
 ### Low Frequency [Hz]
 - **Description**: Sets the cutoff frequency for the low band, which defines the upper limit of the low-frequency range.
 - **Usage**: Enter the desired frequency value in Hz.
