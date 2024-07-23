@@ -30,6 +30,7 @@ Below is a list of blocksets available in the AVE Mixer User Control software. T
   - [Noise Gates](Noise-Gates-(Outputs))
   - [Compressors](Compressors-(Outputs))
   - [Limiters](Limiters-(Outputs))
+  - [Output I/O](Output-I‐O-(Outputs))
 
 ### How to Use the Wiki
 - Navigate through the blocksets using the links above.
