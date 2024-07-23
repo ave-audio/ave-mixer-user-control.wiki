@@ -4,6 +4,10 @@ The Faders Blockset provides precise control over the input levels of multiple c
 
 ## Components of the Faders (Inputs) Panel
 
+### Input Channel
+- **Description**: It represents the input channel.
+- **Usage**: Corresponds to the physical input channel on the mixer. Click on the input channel name to edit and rename it.
+
 ### Level Fader
 - **Description**: Controls the volume level of the input channel using a vertical slider.
 - **Usage**: Drag the fader up to increase volume or down to decrease volume. Volume levels range from -60 dB to +10 dB, as indicated by the scale next to the fader.
