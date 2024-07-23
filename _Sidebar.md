@@ -18,3 +18,4 @@
   - [Delays](Delays-(Outputs))
   - [Equalizers](Equalizers-(Outputs))
     - [Parametric Equalizer](Parametric-Equalizer-(Outputs))
+    - [Graphic Equalizer](Graphic-Equalizer-(Outputs))
