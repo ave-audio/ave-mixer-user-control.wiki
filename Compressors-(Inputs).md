@@ -4,6 +4,10 @@ The Compressor Blockset is designed to control the dynamic range of audio signal
 
 ## Components of the Compressor Panel
 
+### Input Channels
+- **Description**: Each column represents an input channel, such as `Input1`, `Input2`, etc.
+- **Usage**: Corresponds to the physical output channels on the mixer. Click on the input channel name to edit and rename it.
+
 ### Insert I/O
 - **Description**: Used to enable or disable the compressor on the relative input channel.
 - **Usage**: Toggle the button to turn the compressor on or off for the selected input.
