@@ -9,7 +9,7 @@ Below is a list of blocksets available in the AVE Mixer User Control software. T
 ### Blocksets
 - [Inputs Blocksets](#)
   - [Peak Meters](Peak‐Meters-(Inputs))
-  - [Input I/O](Input‐I‐O-(Inputs))
+  - [Input I/O](Input-I‐O-(Inputs))
   - [Equalizers](Parametric-Equalizer-(Inputs))
     - [Low‐Pass High‐Pass Filter](Low‐Pass-High‐Pass-Filter-(Inputs))
     - [Parametric Equalizer](Parametric-Equalizer-(Inputs))
