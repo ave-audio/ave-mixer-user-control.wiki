@@ -15,8 +15,17 @@ Each output channel has dedicated controls and indicators for easy and precise m
 - **Usage**: Monitor the clipping indicator to ensure that the output signal is not distorting. Adjust the output level if the indicator lights up.
 
 #### Peak Level Meter
-- **Description**: A vertical bar meter that displays the peak level of the output signal in decibels relative to full scale (dBFS).
+- **Description**: A vertical bar meter that displays the peak level of the output signal in decibels relative to full scale (dBFS). The meter displays real-time peak levels ranging from -100 dBFS to +10 dBFS.
 - **Usage**: Observe the peak level meter to monitor the output signal level. Ensure that the peak levels stay within the desired range to maintain audio quality.
+
+### Tips for Optimal Use
+
+- **Avoid Clipping**: Always monitor the peak levels to ensure they do not enter the clipping zone. Adjust the output level accordingly.
+- **Peak vs. RMS**: Remember that this blockset measures peak levels, which can help identify short, intense bursts of signal that RMS meters might miss.
+
+### Troubleshooting
+
+- **Persistent Clipping**: If the clipping indicator is frequently lighting up, reduce the output level or check the source signal for excessive levels.
 
 ### Additional Information
 
