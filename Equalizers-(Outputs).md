@@ -8,7 +8,7 @@ Each output channel has dedicated controls and indicators for easy and precise a
 
 ### Output Channels
 - **Description**: Each column represents an output channel, such as `Output1`, `Output2`, etc.
-- **Usage**: Corresponds to the physical output channels on the mixer.
+- **Usage**: Corresponds to the physical output channels on the mixer. Click on the output channel name to edit and rename it.
 
 ### Parametric EQ
 - **Description**: Button to open the parametric equalizer settings.
